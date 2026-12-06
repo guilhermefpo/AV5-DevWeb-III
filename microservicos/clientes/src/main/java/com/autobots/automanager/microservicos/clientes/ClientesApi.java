@@ -13,7 +13,7 @@ import com.autobots.automanager.microservicos.clientes.servicos.ClientesConsulta
 @RestController
 @RequestMapping("/api/empresas/{empresaId}/clientes")
 @PreAuthorize("hasAnyRole('ADMINISTRADOR','GERENTE','VENDEDOR')")
-public class ClientesApi { //Lose My Mind - Wiz Khalifa
+public class ClientesApi { // Half Alive - Mckenna Grece
     @Autowired
     private ClientesConsultaServico clientesConsultaServico;
 
